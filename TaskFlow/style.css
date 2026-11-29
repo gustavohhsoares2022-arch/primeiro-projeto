@@ -1,0 +1,30 @@
+[data-testid="stHeader"] { background: #101311; }
+.block-container { max-width: 71rem; padding: 4.8rem 2rem 4rem; }
+.tf-brand { display: flex; align-items: center; gap: .7rem; font-weight: 700; font-size: 1.05rem; margin-bottom: 1.3rem; }
+.tf-mark { display: grid; place-items: center; height: 2rem; width: 2rem; background: #b7f36a; border-radius: .55rem; color: #18220d; font-size: 1.25rem; }
+.tf-hero { border: 1px solid #343e32; border-radius: 1.25rem; padding: clamp(1.25rem, 4vw, 2.6rem); background: radial-gradient(ellipse at 100% 0%, #293b22, #191f1a 65%); }
+.tf-hero h1 { padding: 0; margin: 0 0 .5rem; font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.1; letter-spacing: -.055em; }
+.tf-hero p { color: #bac4ba; margin: 0; }
+.tf-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; margin: .3rem 0 .5rem; }
+.tf-metric { display: grid; gap: .3rem; padding: .95rem 1.05rem; border-radius: .9rem; border: 1px solid #303931; background: #191e1a; }
+.tf-metric span { color: #bac4ba; font-size: .83rem; }
+.tf-metric strong { font-size: 1.8rem; line-height: 1.17; letter-spacing: -.05em; overflow-wrap: anywhere; }
+.tf-metric:last-child strong { color: #b7f36a; }
+.tf-progress { display: block; width: 100%; height: .4rem; margin: .3rem 0 1.05rem; border: 0; background: #303931; border-radius: 1rem; overflow: hidden; }
+.tf-progress::-webkit-progress-bar { background: #303931; border-radius: 1rem; }
+.tf-progress::-webkit-progress-value { background: #b7f36a; border-radius: 1rem; }
+.tf-progress::-moz-progress-bar { background: #b7f36a; border-radius: 1rem; }
+[data-testid="stBaseButton-primary"] { color: #18220d; font-weight: 650; }
+[data-testid="stBaseButton-primary"]:hover { color: #18220d; background: #cbfb91; }
+.tf-task-title { display: block; font-size: 1.05rem; overflow-wrap: anywhere; }
+.tf-done { color: #aebbb0; text-decoration: line-through; }
+.tf-description { color: #bac4ba; overflow-wrap: anywhere; white-space: pre-wrap; margin: .45rem 0 0; font-size: .9rem; }
+.tf-priority { display: inline-flex; margin-top: .4rem; border-radius: 2rem; padding: .1rem .55rem; background: #23372c; color: #b8efd1; font-size: .75rem; }
+.tf-priority-medium { background: #3a301c; color: #ffdd97; }
+.tf-priority-high { background: #422826; color: #ffbeb6; }
+.tf-priority + .tf-status { margin-left: .6rem; }
+.tf-status { color: #b9c4ba; font-size: .78rem; }
+@media (max-width: 700px) {
+    .block-container { padding: 4.7rem 1rem 2.5rem; }
+    .tf-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
